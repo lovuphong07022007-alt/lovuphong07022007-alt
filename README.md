@@ -34,14 +34,14 @@ I'm an Artificial Intelligence undergraduate at **Vinh University** (Class **66K
 
 ---
 
-### Featured Project
+### Featured Projects
 
-#### 📊 [CTDL-GT-Nhom10-66K-AI](https://github.com/lovuphong07022007-alt/CTDL-GT-Nhom10-66K-AI)
-*Unified Data Structures & Algorithms Suite & Benchmarks (Pure Python 3.9+, zero external dependencies)*
-
-- Unified **16 practical modules** into a single CLI application covering recursion & explicit stack elimination, 4 sorting algorithms (`Selection`, `Insertion`, `Bubble`, `Quick Sort`) with empirical benchmarks, and a Shunting-Yard + RPN algebraic expression evaluator with regex tokenization.
-- Implemented an $O(n)$ Greedy + Monotonic Stack algorithm (Topic B13) validated across **145,657 automated test cases** (including exhaustive brute-force verification) and benchmarked up to $n = 100{,}000$ digits with `tracemalloc` memory profiling.
-- Published full technical walkthrough on [YouTube](https://youtu.be/Rg9jhxKD-7E).
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| 📊 **[CTDL-GT-Nhom10-66K-AI](https://github.com/lovuphong07022007-alt/CTDL-GT-Nhom10-66K-AI)** | Python 3.9+ | Unified 16 DSA modules (recursion/stack, 4 sorting benchmarks, Shunting-Yard + RPN evaluator, $O(n)$ Monotonic Stack verified on **145,657 test cases** & $n = 100{,}000$ benchmarks). [YouTube Demo](https://youtu.be/Rg9jhxKD-7E) |
+| 🧹 **[sheet-cleaner-cli](https://github.com/lovuphong07022007-alt/sheet-cleaner-cli)** | Python (CLI, `unittest`) | Zero-dependency CSV/TSV cleaning CLI: normalizes Vietnamese phone numbers (`+84`/`84` → `0x`), emails, and ISO dates, deduplicates by key columns, merges files, and exports Markdown audit reports. |
+| 🛍️ **[vn-shop-landing-template](https://github.com/lovuphong07022007-alt/vn-shop-landing-template)** | HTML5, CSS3, JS | Fast, mobile-first landing page template for local shops & service businesses with light/dark mode, pricing tiers, FAQ accordion, and one-click Zalo/Messenger order summary copy. |
+| 🧾 **[freelance-quote-calculator](https://github.com/lovuphong07022007-alt/freelance-quote-calculator)** | HTML5, CSS3, JS | Interactive web app for freelancers to calculate VND/USD quotes with dynamic line items, discounts/tax, chat-ready copy, and A4 print-to-PDF export. |
 
 ---
 
